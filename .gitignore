@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.pem
+*.key
+*.jks
+*.apk
+*.jsonl
+.env
